@@ -36,9 +36,11 @@
 ```python
 class Talha:
     studied  = "FAST-NUCES Islamabad"
-    into     = ["LLMs", "RAG", "GenAI"]
+    into     = ["LLMs", "RAG", "DevOps"]
     builds   = ["agents", "scrapers",
-                "full-stack apps"]
+                "full-stack apps", "CRMs",
+                "microservices", "ERP solutions",
+                "mobile apps"]
     ask_me   = ["Python", "AI/ML",
                 "React + Node"]
 ```
